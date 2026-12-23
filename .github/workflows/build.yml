@@ -19,6 +19,3 @@ jobs:
         with:
           name: nexus-visual-3.2.1-jar
           path: build/libs/*.jar
-```[cite: 22]
-
-После коммита зайди во вкладку **Actions** — там запустится сборка, а готовый `.jar` появится в **Artifacts** (если Gradle не найдёт wrapper `gradlew`, шаг `gradle build --no-daemon` из workflow уже рассчитан на системный Gradle[cite: 22], но при ошибках маппингов/импортов придётся править сами классы `visual.*`[cite: 22, 30, 33]).
